@@ -1,0 +1,148 @@
+<en-US>
+New: Health Report - a structured summary of the data you track in Elfie, ready to review and share:
+
+• View your full health history in a clear, organized report
+• See your lab results, vitals and lifestyle trends in one place
+• Save and share your report with doctors or healthcare providers
+
+From tracking to meaningful health conversations.
+</en-US>
+
+<en-CA>
+New: Health Report - a structured summary of the data you track in Elfie, ready to review and share:
+
+• View your full health history in a clear, organized report
+• See your lab results, vitals and lifestyle trends in one place
+• Save and share your report with doctors or healthcare providers
+
+From tracking to meaningful health conversations.
+</en-CA>
+
+<en-GB>
+New: Health Report - a structured summary of the data you track in Elfie, ready to review and share:
+
+• View your full health history in a clear, organized report
+• See your lab results, vitals and lifestyle trends in one place
+• Save and share your report with doctors or healthcare providers
+
+From tracking to meaningful health conversations.
+</en-GB>
+
+<ar>
+جديد: تقرير الصحة - ملخص منظم للبيانات التي تتابعها في Elfie، جاهز للمراجعة والمشاركة:
+
+• اعرض سجل صحتك الكامل في تقرير واضح ومنظم
+• اطلع على نتائج التحاليل المعملية وعلاماتك الحيوية واتجاهات نمط حياتك في مكان واحد
+• احفظ تقريرك وشاركه مع الأطباء أو مقدمي الرعاية الصحية
+
+من المتابعة إلى المحادثات الهادفة حول الصحة.
+</ar>
+
+<vi>
+Mới: Báo cáo Sức khỏe – bản tóm tắt về dữ liệu sức khoẻ bạn theo dõi trong Elfie, sẵn sàng để xem lại và chia sẻ:
+
+• Xem toàn bộ lịch sử sức khỏe trong một báo cáo rõ ràng, gọn gàng
+• Theo dõi kết quả xét nghiệm, chỉ số sức khoẻ và xu hướng lối sống
+• Lưu và chia sẻ báo cáo với bác sĩ hoặc nhân viên y tế
+
+Từ việc theo dõi dữ liệu đến những cuộc trao đổi sức khoẻ ý nghĩa hơn.
+</vi>
+
+<tr-TR>
+Yeni: Sağlık Raporu - Elfie'de takip ettiğiniz verilerin yapılandırılmış bir özeti, incelemeye ve paylaşmaya hazır:
+
+• Tüm sağlık geçmişinizi net ve düzenli bir raporda görüntüleyin
+• Laboratuvar sonuçlarınızı, hayati belirtilerinizi ve yaşam tarzı trendlerinizi tek bir yerde görün
+• Raporunuzu kaydedin ve doktorlar veya sağlık uzmanlarıyla paylaşın
+
+Yakından takip ile daha iyi sağlık yönetimi.
+</tr-TR>
+
+<pt-BR>
+Novo: Relatório de Saúde - um resumo estruturado dos dados que você acompanha no Elfie, pronto para revisar e compartilhar:
+
+• Veja seu histórico completo em um relatório, claro e organizado
+• Visualize exames, sinais vitais e tendências de estilo de vida em um só lugar
+• Salve e compartilhe com médicos e profissionais de saúde
+
+Do acompanhamento a conversas mais significativas sobre sua saúde.
+</pt-BR>
+
+<ro>
+Noutate: Raportul de sănătate – un rezumat structurat al datelor urmărite în Elfie, gata de consultat și partajat.
+
+• Vedeți istoricul sănătății într-un raport clar.
+• Consultați analizele, semnele vitale și tendințele într-un singur loc.
+• Salvați și partajați raportul cu medicii.
+
+De la monitorizare la conversații mai bune despre sănătate.
+</ro>
+
+<es-419>
+Nuevo: Reporte de Salud – un resumen estructurado de los datos que registras en Elfie, listo para revisar y compartir.
+
+• Visualiza tu historial de salud en un reporte claro y organizado
+• Consulta resultados de laboratorio, signos vitales y tendencias de estilo de vida en un solo lugar
+• Guarda y comparte tu reporte con tu médico
+
+De registrar datos a tener mejores conversaciones sobre tu salud.
+</es-419>
+
+<fr-FR>
+Nouveau : Rapport de santé – un résumé structuré de vos données dans Elfie, à consulter et partager :
+
+• Consultez tout votre historique de santé dans un rapport clair et organisé
+• Retrouvez résultats d'analyses et habitudes de vie au même endroit
+• Enregistrez et partagez le rapport avec vos médecins ou professionnels de santé
+
+Passez du simple suivi à une meilleure compréhension de votre santé.
+</fr-FR>
+
+<fil>
+New: Health Report — isang structured summary ng lahat ng health data na tina-track mo sa Elfie, ready at i-review at i-share.
+
+• View your full health history in a clear, organized report 
+• See your lab results, vitals and lifestyle trends in one place 
+• Save and share your report with doctors or healthcare providers
+
+From tracking to meaningful health conversations.
+</fil>
+
+<ms>
+Baharu: Laporan Kesihatan - ringkasan berstruktur data yang anda jejaki di Elfie, sedia untuk semak dan kongsi:
+• Lihat sejarah kesihatan penuh anda dalam laporan yang jelas dan teratur
+• Lihat keputusan makmal, tanda vital dan trend gaya hidup anda di satu tempat
+• Simpan dan kongsi laporan anda dengan doktor atau penyedia penjagaan kesihatan
+
+Dari penjejakan ke perbualan kesihatan yang bermakna.
+</ms>
+
+<id>
+Baru: Laporan Kesehatan - ringkasan terstruktur dari data Elfie Anda, siap untuk Anda tinjau dan bagikan:
+
+• Lihat riwayat kesehatan lengkap dalam laporan yang jelas dan terorganisir
+• Lihat hasil lab, tanda vital, dan tren gaya hidup di satu tempat
+• Simpan dan bagikan laporan dengan dokter atau penyedia layanan kesehatan Anda
+
+Pelacakan data yang berujung pada percakapan kesehatan yang bermakna
+</id>
+
+<zh-CN>
+新功能：健康报告——您在Elfie中追踪数据的结构化摘要，随时可查看和分享：
+
+• 以清晰有序的报告形式查看完整健康历史
+• 一站式查看实验室检测结果、生命体征及生活方式趋势
+• 保存报告并与医生或医疗保健提供者共享
+
+从数据追踪到深度健康对话。
+</zh-CN>
+
+<zh-TW>
+全新推出：健康報告——將您在Elfie追蹤的數據結構化彙整，隨時可檢視與分享：
+
+• 以清晰有序的報告檢視完整健康歷程
+• 集中查看實驗室檢測結果、生命徵象與生活習慣趨勢
+• 儲存並與醫師或醫療人員分享您的報告
+
+從數據追蹤到深度健康對話。
+</zh-TW>
